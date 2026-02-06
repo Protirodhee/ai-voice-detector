@@ -1,0 +1,8 @@
+flask
+gunicorn
+torch
+numpy
+librosa
+soundfile
+requests
+scipy
